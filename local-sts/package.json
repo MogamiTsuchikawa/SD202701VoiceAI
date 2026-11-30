@@ -1,0 +1,14 @@
+{
+  "name": "@voice-samples/local-sts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "server": "tsx src/server/index.ts",
+    "build": "vite build",
+    "one-shot": "tsx src/server/one-shot.ts",
+    "models": "tsx scripts/fetch-models.ts",
+    "gemma": "tsx scripts/setup-gemma.ts",
+    "typecheck": "tsc --noEmit"
+  }
+}

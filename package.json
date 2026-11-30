@@ -1,0 +1,40 @@
+{
+  "name": "softwaredesign-voice-examples",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "gpt-live",
+    "local-sts"
+  ],
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "check": "npm run typecheck --workspaces && tsc --noEmit -p tsconfig.tools.json && biome lint gpt-live/src gpt-live/tests gpt-live/vite.config.ts local-sts/src local-sts/tests local-sts/scripts local-sts/vite.config.ts excerpts/extract.ts vitest.config.ts && npm run excerpts -- --check",
+    "test": "vitest run",
+    "build": "npm run build --workspaces",
+    "excerpts": "tsx excerpts/extract.ts"
+  },
+  "dependencies": {
+    "@hono/node-server": "2.1.6",
+    "dotenv": "18.0.9",
+    "hono": "4.13.16",
+    "koffi": "3.3.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "ws": "8.22.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.4",
+    "@types/node": "24.19.2",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@types/ws": "8.18.2",
+    "@vitejs/plugin-react": "6.2.1",
+    "playwright": "1.65.0-alpha-2026-10-30",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "vite": "8.3.5",
+    "vitest": "5.1.0"
+  }
+}

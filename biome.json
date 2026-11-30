@@ -1,0 +1,28 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.6.4/schema.json",
+  "files": {
+    "includes": [
+      "**",
+      "!!**/vendor",
+      "!!**/build",
+      "!!**/models",
+      "!!**/artifacts",
+      "!!**/outputs",
+      "!!**/.venv",
+      "!!**/node_modules",
+      "!!**/dist",
+      "!!**/.mypy_cache",
+      "!!excerpts/list*"
+    ],
+    "ignoreUnknown": true
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "recommended"
+    }
+  },
+  "assist": {
+    "enabled": false
+  }
+}

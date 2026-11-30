@@ -1,0 +1,13 @@
+{
+  "name": "@voice-samples/gpt-live",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "server": "tsx src/server/index.ts",
+    "build": "vite build",
+    "check": "tsc --noEmit",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  }
+}

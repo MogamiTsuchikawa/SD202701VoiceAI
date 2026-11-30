@@ -1,0 +1,25 @@
+# Local dependencies, downloaded models and measurements.
+.DS_Store
+/output/playwright/
+.tools/
+.cache/
+**/.venv/
+**/node_modules/
+**/dist/
+**/.vite/
+**/vendor/
+**/build/
+**/models/
+**/artifacts/
+**/outputs/
+**/__pycache__/
+**/.mypy_cache/
+*.py[cod]
+*.wav
+*.aiff
+*.gguf
+*.bin
+.env
+.env.*
+!.env.example
+!.env.*.example

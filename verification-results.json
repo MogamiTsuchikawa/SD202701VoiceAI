@@ -1,0 +1,1025 @@
+{
+  "verifiedAt": "2026-11-04",
+  "timezone": "Asia/Tokyo",
+  "implementation": "TypeScript / React + Vite / Hono / npm workspaces",
+  "environment": {
+    "os": "macOS 26.4 (25E246)",
+    "chip": "Apple M5 Max",
+    "cpuCores": 18,
+    "memoryGiB": 128,
+    "node": "24.0.1",
+    "npm": "11.3.0",
+    "chromium": "157.0.8103.15 (Playwright revision 1252)",
+    "speechCpp": "03555100287c118b41d1b475044e5ab1e07baa8c",
+    "ggml": "e1a9ac12edbb57402618fd6936598603f5ee6266",
+    "workerProtocol": 4,
+    "cApiMajor": 4,
+    "ollama": "0.40.9"
+  },
+  "checks": {
+    "npmCi": "passed",
+    "typecheck": "passed",
+    "biomeLint": "passed",
+    "vitest": {
+      "passed": 21,
+      "files": 4,
+      "gptLive": 11,
+      "localSts": 10
+    },
+    "viteBuilds": 2,
+    "excerpts": 6,
+    "auditVulnerabilities": 0,
+    "modelGgufHashes": 3,
+    "gemmaBlobs": 8,
+    "cppRebuiltThisRun": false,
+    "vadPauseRealSileroFixtures": 9,
+    "vadPauseRealBrowserTurns": 9,
+    "memoryRssSamples": 1420
+  },
+  "live": {
+    "model": "gpt-live-1",
+    "backend": "gpt-6-luna",
+    "attempts": [
+      {
+        "number": 1,
+        "sessionStarted": true,
+        "sessionClosed": true,
+        "microphoneStopped": true,
+        "peerClosed": true,
+        "remoteTracks": 1,
+        "nonzeroOutputFrameObservations": 0,
+        "inputTranscript": "…",
+        "outputTranscript": "…",
+        "toolExecutionsThisAttempt": 0,
+        "lightOn": false,
+        "voiceUsageSeconds": 18,
+        "firstReplyFromInputAmplitudeEndMs": null,
+        "outcome": "session lifecycle passed; fake microphone silent"
+      },
+      {
+        "number": 2,
+        "sessionStarted": true,
+        "sessionClosed": true,
+        "microphoneStopped": true,
+        "peerClosed": true,
+        "remoteTracks": 1,
+        "nonzeroOutputFrameObservations": 54,
+        "inputTranscript": "リビングの照明をつけて",
+        "outputTranscript": "はい、じゅんびするね。",
+        "toolExecutionsThisAttempt": 1,
+        "lightOn": true,
+        "voiceUsageSeconds": 15,
+        "firstReplyFromInputAmplitudeEndMs": 2350.1,
+        "outcome": "audio/transcripts/tool/resume/lifecycle passed"
+      },
+      {
+        "number": 3,
+        "sessionStarted": true,
+        "sessionClosed": true,
+        "microphoneStopped": true,
+        "peerClosed": true,
+        "remoteTracks": 1,
+        "nonzeroOutputFrameObservations": 133,
+        "inputTranscript": "リビングの照明をつけて",
+        "outputTranscript": "はい、今操作します。リビングの照明をつけ",
+        "toolExecutionsThisAttempt": 1,
+        "lightOn": true,
+        "voiceUsageSeconds": 15,
+        "firstReplyFromInputAmplitudeEndMs": 2549.3,
+        "outcome": "audio/transcripts/tool/resume/lifecycle passed"
+      }
+    ],
+    "totalVoiceUsageSeconds": 48,
+    "latencyMeaning": "Last microphone RMS>0.005 frame to first remote RMS>0.005 frame; initial acknowledgement, not operation-completion response or acoustic latency",
+    "fullFinalSentencePlaybackVerified": false,
+    "apiSchemaMismatchObserved": false,
+    "fixture": {
+      "sha256": "a584bdcc923dab392e2f3118186257096a5bde6d50908f0f1abb906a93d9e009",
+      "sampleRate": 48000,
+      "channels": 1,
+      "durationSeconds": 53.813938,
+      "phrase": "リビングの照明を点けて。"
+    },
+    "harnessIssue": "Initial fake input was silent; adding --no-sandbox and --disable-features=AudioServiceSandbox restored signal. Individual cause not isolated."
+  },
+  "localSts": {
+    "oneShot": {
+      "coldMs": {
+        "stt_final": 38.5525,
+        "llm_first_token": 2943.273375,
+        "tts_first_pcm": 51.503833,
+        "confirmed_to_first_pcm": 3055.134291
+      },
+      "warmMs": {
+        "stt_final": 49.660916,
+        "llm_first_token": 37.460584,
+        "confirmed_to_first_pcm": 155.602708,
+        "tts_first_pcm": 47.300375
+      },
+      "answer": "日本の首都は東京です。",
+      "asrReadback": "日本の首都は東京です。",
+      "output": {
+        "sampleRate": 48000,
+        "channels": 1,
+        "durationSeconds": 3.72,
+        "bytes": 357164,
+        "sha256": "6ffe4b5aa830a87eea19c7ecf00adc353be1e62e03a198517e616cd50d5d8449",
+        "matchesPriorPythonOutput": true
+      }
+    },
+    "sameFixtureBrowser": {
+      "input": "リビングの照明をつけて、",
+      "output": "スマートホームデバイスを使ってリビングの照明を点灯させてください。",
+      "ms": {
+        "stt_final": 38.368,
+        "llm_first_token": 56.28425,
+        "confirmed_to_first_pcm": 223.506875,
+        "tts_first_pcm": 54.809292
+      },
+      "receivedPcmChunks": 4,
+      "scheduledPcmChunks": 4
+    },
+    "interruptionBrowser": {
+      "partialCount": 7,
+      "finalCount": 2,
+      "turns": [
+        {
+          "turn": 1,
+          "ms": {
+            "stt_partial": 40.132083,
+            "vad_final": 534,
+            "stt_final": 38.373333,
+            "llm_first_token": 55.510708,
+            "confirmed_to_first_pcm": 164.080209,
+            "tts_first_pcm": 49.799125
+          },
+          "vadRegionEndToFirstPcmEstimateMs": 698.080209
+        },
+        {
+          "turn": 2,
+          "ms": {
+            "stt_partial": 32.246375,
+            "vad_final": 594,
+            "stt_final": 18.762917,
+            "llm_first_token": 143.10275,
+            "confirmed_to_first_pcm": 253.610583,
+            "tts_first_pcm": 54.822125
+          },
+          "vadRegionEndToFirstPcmEstimateMs": 847.610583
+        }
+      ],
+      "stoppedSourcesBeforeEnd": 2,
+      "playbackStopsBeforeEnd": 1,
+      "stoppedSourcesAfterEnd": 5,
+      "activeSourcesAfterEnd": 0,
+      "receivedPcmChunks": 6,
+      "scheduledPcmChunks": 6,
+      "realComputeCancelVerified": false,
+      "fixtureSha256": "8c95dea029c1554e23364c74c3e22e6225647642ec2c3a73b32d0a6d98f4695b"
+    },
+    "firstPcmMeaning": "First nonempty PCM received by Hono; not browser scheduling or acoustic playback",
+    "hasLightingTool": false,
+    "tunedBrowser": {
+      "minSilenceDurationMs": 280,
+      "captureChunkMs": 50,
+      "speechPadMs": 30,
+      "threshold": 0.5,
+      "minSpeechDurationMs": 250,
+      "modelLoaded": true,
+      "fixtureSha256": "8c95dea029c1554e23364c74c3e22e6225647642ec2c3a73b32d0a6d98f4695b",
+      "representativeTrial": 2,
+      "turns": [
+        {
+          "turn": 1,
+          "input": "こんにちは。日本の首都はどこですか。短く答えてください。",
+          "ms": {
+            "vad_final": 334.0000000000005,
+            "stt_final": 34.974042000001646,
+            "llm_first_token": 52.585916000003635,
+            "confirmed_to_first_pcm": 158.06220900000335,
+            "tts_first_pcm": 49.517165999997815
+          },
+          "vadRegionEndToFirstPcmEstimateMs": 492.06220900000386
+        },
+        {
+          "turn": 2,
+          "input": "リビングの照明をつけて",
+          "ms": {
+            "vad_final": 293.9999999999987,
+            "stt_final": 17.14108299999498,
+            "llm_first_token": 50.597249999998894,
+            "confirmed_to_first_pcm": 159.99445800000103,
+            "tts_first_pcm": 55.311208000006445
+          },
+          "vadRegionEndToFirstPcmEstimateMs": 453.9944579999997
+        }
+      ],
+      "trials": [
+        {
+          "trial": 1,
+          "turns": [
+            {
+              "turn": 1,
+              "input": "こんにちは。日本の首都はどこですか。短く答えてください。",
+              "ms": {
+                "vad_final": 302.0000000000005,
+                "stt_final": 56.44462500000009,
+                "llm_first_token": 81.51699999999983,
+                "confirmed_to_first_pcm": 210.69837499999994,
+                "tts_first_pcm": 51.26079099999697
+              },
+              "vadRegionEndToFirstPcmEstimateMs": 512.6983750000004
+            },
+            {
+              "turn": 2,
+              "input": "リビングの照明をつけて",
+              "ms": {
+                "vad_final": 293.9999999999987,
+                "stt_final": 25.590790999998717,
+                "llm_first_token": 48.207416999997804,
+                "confirmed_to_first_pcm": 160.67412500000137,
+                "tts_first_pcm": 52.71162499999991
+              },
+              "vadRegionEndToFirstPcmEstimateMs": 454.67412500000006
+            }
+          ],
+          "partialCount": 6,
+          "finalCount": 2,
+          "receivedPcmChunks": 6,
+          "scheduledPcmChunks": 6,
+          "stoppedSourcesBeforeEnd": 2,
+          "stoppedSourcesAfterEnd": 2,
+          "activeSourcesAfterEnd": 0
+        },
+        {
+          "trial": 2,
+          "turns": [
+            {
+              "turn": 1,
+              "input": "こんにちは。日本の首都はどこですか。短く答えてください。",
+              "ms": {
+                "vad_final": 334.0000000000005,
+                "stt_final": 34.974042000001646,
+                "llm_first_token": 52.585916000003635,
+                "confirmed_to_first_pcm": 158.06220900000335,
+                "tts_first_pcm": 49.517165999997815
+              },
+              "vadRegionEndToFirstPcmEstimateMs": 492.06220900000386
+            },
+            {
+              "turn": 2,
+              "input": "リビングの照明をつけて",
+              "ms": {
+                "vad_final": 293.9999999999987,
+                "stt_final": 17.14108299999498,
+                "llm_first_token": 50.597249999998894,
+                "confirmed_to_first_pcm": 159.99445800000103,
+                "tts_first_pcm": 55.311208000006445
+              },
+              "vadRegionEndToFirstPcmEstimateMs": 453.9944579999997
+            }
+          ],
+          "partialCount": 6,
+          "finalCount": 2,
+          "receivedPcmChunks": 6,
+          "scheduledPcmChunks": 6,
+          "stoppedSourcesBeforeEnd": 2,
+          "stoppedSourcesAfterEnd": 5,
+          "activeSourcesAfterEnd": 0
+        }
+      ],
+      "realComputeCancelVerified": false
+    },
+    "vadTuning": {
+      "method": "Real Silero C API, 16 kHz PCM16, three Kyoko contexts at 200/250/300 ms embedded pauses; thresholds and 30 ms padding unchanged",
+      "fixtures": [
+        {
+          "name": "capital-pause-200",
+          "text": "日本の首都は[[slnc 200]]どこですか。短く答えてください。",
+          "sha256": "6df2e280a7b7f1b2cfd90b4fad7e7b37e06f35143c61658b7d504f4e38ba8e4b",
+          "pauseMs": 200,
+          "quietIntervals": [
+            {
+              "start": 2.470625,
+              "end": 2.6933125,
+              "durationMs": 222.6875
+            },
+            {
+              "start": 3.4071875,
+              "end": 3.638875,
+              "durationMs": 231.6875
+            },
+            {
+              "start": 5.32025,
+              "end": 7.3505625,
+              "durationMs": 2030.3125
+            }
+          ]
+        },
+        {
+          "name": "light-pause-200",
+          "text": "今日は[[slnc 200]]リビングの照明を[[slnc 200]]つけてください。",
+          "sha256": "3f74b1d982725233ecafbfd92fe684840839e300774a419bbbd938e75f52a8ff",
+          "pauseMs": 200,
+          "quietIntervals": [
+            {
+              "start": 2.0245625,
+              "end": 2.241125,
+              "durationMs": 216.5625
+            },
+            {
+              "start": 3.5696875,
+              "end": 3.8444375,
+              "durationMs": 274.75
+            },
+            {
+              "start": 4.81,
+              "end": 6.838375,
+              "durationMs": 2028.375
+            }
+          ]
+        },
+        {
+          "name": "tomorrow-pause-200",
+          "text": "明日の朝は[[slnc 200]]いつもより早く[[slnc 200]]起こしてください。",
+          "sha256": "d844d3a3bfaf85b3430911d22d0820ae0b4b75d5056b871fd69542e4a490cef8",
+          "pauseMs": 200,
+          "quietIntervals": [
+            {
+              "start": 2.3855625,
+              "end": 2.597375,
+              "durationMs": 211.8125
+            },
+            {
+              "start": 3.2773125,
+              "end": 3.359625,
+              "durationMs": 82.3125
+            },
+            {
+              "start": 3.5876875,
+              "end": 3.677625,
+              "durationMs": 89.9375
+            },
+            {
+              "start": 3.799875,
+              "end": 4.007625,
+              "durationMs": 207.75
+            },
+            {
+              "start": 5.040375,
+              "end": 7.0648125,
+              "durationMs": 2024.4375
+            }
+          ]
+        },
+        {
+          "name": "capital-pause-250",
+          "text": "日本の首都は[[slnc 250]]どこですか。短く答えてください。",
+          "sha256": "528802723f37d12b2a2b1a5be58aece2b184278ff6d2c704597dbefd70fe35a9",
+          "pauseMs": 250,
+          "quietIntervals": [
+            {
+              "start": 2.470625,
+              "end": 2.7448125,
+              "durationMs": 274.1875
+            },
+            {
+              "start": 3.464,
+              "end": 3.68875,
+              "durationMs": 224.75
+            },
+            {
+              "start": 5.370375,
+              "end": 7.397,
+              "durationMs": 2026.6250000000002
+            }
+          ]
+        },
+        {
+          "name": "light-pause-250",
+          "text": "今日は[[slnc 250]]リビングの照明を[[slnc 250]]つけてください。",
+          "sha256": "4efc768ad843dc9e36049d0434ead3a0d3102dbe598bad5b0ef073aa8e9c6a46",
+          "pauseMs": 250,
+          "quietIntervals": [
+            {
+              "start": 2.0245625,
+              "end": 2.291,
+              "durationMs": 266.4375
+            },
+            {
+              "start": 3.6189375,
+              "end": 3.9354375,
+              "durationMs": 316.5
+            },
+            {
+              "start": 4.909875,
+              "end": 6.9428125,
+              "durationMs": 2032.9375
+            }
+          ]
+        },
+        {
+          "name": "tomorrow-pause-250",
+          "text": "明日の朝は[[slnc 250]]いつもより早く[[slnc 250]]起こしてください。",
+          "sha256": "2c64b99e3021fb2e2ff4e3c2a28d68b657d57dfa88edabf3b548e3074eaa9d2b",
+          "pauseMs": 250,
+          "quietIntervals": [
+            {
+              "start": 2.3855625,
+              "end": 2.643375,
+              "durationMs": 257.8125
+            },
+            {
+              "start": 3.3273125,
+              "end": 3.4073125,
+              "durationMs": 80
+            },
+            {
+              "start": 3.63775,
+              "end": 3.7275,
+              "durationMs": 89.75
+            },
+            {
+              "start": 3.8498125,
+              "end": 4.107375,
+              "durationMs": 257.5625
+            },
+            {
+              "start": 5.14025,
+              "end": 7.1693125,
+              "durationMs": 2029.0625000000002
+            }
+          ]
+        },
+        {
+          "name": "capital-pause-300",
+          "text": "日本の首都は[[slnc 300]]どこですか。短く答えてください。",
+          "sha256": "2179dfc700701f16479be14d0c89fe9c490da03e13435b9aa63b806074a06d19",
+          "pauseMs": 300,
+          "quietIntervals": [
+            {
+              "start": 2.470625,
+              "end": 2.7926875,
+              "durationMs": 322.0625
+            },
+            {
+              "start": 3.507,
+              "end": 3.738625,
+              "durationMs": 231.625
+            },
+            {
+              "start": 4.2376875,
+              "end": 4.319875,
+              "durationMs": 82.1875
+            },
+            {
+              "start": 5.420125,
+              "end": 7.4550625,
+              "durationMs": 2034.9374999999998
+            }
+          ]
+        },
+        {
+          "name": "light-pause-300",
+          "text": "今日は[[slnc 300]]リビングの照明を[[slnc 300]]つけてください。",
+          "sha256": "acfc9ef6c53e11c87c1069c26c85be805f12decb161b00bc774540d0bd551994",
+          "pauseMs": 300,
+          "quietIntervals": [
+            {
+              "start": 2.0245625,
+              "end": 2.340875,
+              "durationMs": 316.3125
+            },
+            {
+              "start": 3.6693125,
+              "end": 4.037375,
+              "durationMs": 368.0625
+            },
+            {
+              "start": 5.0096875,
+              "end": 7.03575,
+              "durationMs": 2026.0625
+            }
+          ]
+        },
+        {
+          "name": "tomorrow-pause-300",
+          "text": "明日の朝は[[slnc 300]]いつもより早く[[slnc 300]]起こしてください。",
+          "sha256": "fc7b8cc69efad4a594ffa8db12c18d329e6698a6c8c872b2e6e89e2c448169ae",
+          "pauseMs": 300,
+          "quietIntervals": [
+            {
+              "start": 2.3855625,
+              "end": 2.6933125,
+              "durationMs": 307.75
+            },
+            {
+              "start": 3.37675,
+              "end": 3.4623125,
+              "durationMs": 85.5625
+            },
+            {
+              "start": 3.68625,
+              "end": 3.780625,
+              "durationMs": 94.375
+            },
+            {
+              "start": 3.89975,
+              "end": 4.2071875,
+              "durationMs": 307.4375
+            },
+            {
+              "start": 5.2400625,
+              "end": 7.2738125,
+              "durationMs": 2033.75
+            }
+          ]
+        }
+      ],
+      "comparison": [
+        {
+          "minSilenceMs": 200,
+          "chunkMs": 50,
+          "fixtureCount": 9,
+          "splitFixtures": [
+            "light-pause-300"
+          ],
+          "minimumWaitMs": 225.99999999999997,
+          "maximumWaitMs": 274
+        },
+        {
+          "minSilenceMs": 250,
+          "chunkMs": 50,
+          "fixtureCount": 9,
+          "splitFixtures": [],
+          "minimumWaitMs": 262.00000000000045,
+          "maximumWaitMs": 298.00000000000006
+        },
+        {
+          "minSilenceMs": 280,
+          "chunkMs": 50,
+          "fixtureCount": 9,
+          "splitFixtures": [],
+          "minimumWaitMs": 298.00000000000006,
+          "maximumWaitMs": 331.99999999999983
+        },
+        {
+          "minSilenceMs": 300,
+          "chunkMs": 50,
+          "fixtureCount": 9,
+          "splitFixtures": [],
+          "minimumWaitMs": 322.00000000000006,
+          "maximumWaitMs": 367.99999999999943
+        },
+        {
+          "minSilenceMs": 500,
+          "chunkMs": 50,
+          "fixtureCount": 9,
+          "splitFixtures": [],
+          "minimumWaitMs": 516,
+          "maximumWaitMs": 562.0000000000002
+        }
+      ],
+      "pauseBrowser": {
+        "fixtureSha256": "a807f4e144f9a2ac478e15cf469f57aa746ca2fc58a8a24bddb317dc74c58152",
+        "durationSeconds": 64.5275,
+        "fixtureOrder": [
+          "capital-pause-200",
+          "light-pause-200",
+          "tomorrow-pause-200",
+          "capital-pause-250",
+          "light-pause-250",
+          "tomorrow-pause-250",
+          "capital-pause-300",
+          "light-pause-300",
+          "tomorrow-pause-300"
+        ],
+        "vadFinalCount": 9,
+        "sttFinalCount": 9,
+        "turnDoneCount": 9,
+        "errors": [],
+        "turns": [
+          {
+            "turn": 1,
+            "start": 1.538,
+            "end": 5.47,
+            "waitMs": 330.00000000000006,
+            "text": "日本の首都はどこですか短く答えてください。"
+          },
+          {
+            "turn": 2,
+            "start": 8.994,
+            "end": 12.318,
+            "waitMs": 332.00000000000074,
+            "text": "今日はリビングの照明をつけてください。"
+          },
+          {
+            "turn": 3,
+            "start": 15.714,
+            "end": 19.39,
+            "waitMs": 309.99999999999875,
+            "text": "明日の朝はいつもより早く起こしてください。"
+          },
+          {
+            "turn": 4,
+            "start": 22.786,
+            "end": 26.814,
+            "waitMs": 335.9999999999985,
+            "text": "日本の首都はどこですか短く答えてください"
+          },
+          {
+            "turn": 5,
+            "start": 30.306,
+            "end": 33.726,
+            "waitMs": 323.99999999999807,
+            "text": "今日はリビングの照明をつけてください。"
+          },
+          {
+            "turn": 6,
+            "start": 37.122,
+            "end": 40.894,
+            "waitMs": 306.0000000000045,
+            "text": "明日の朝はいつもより早く起こしてください。"
+          },
+          {
+            "turn": 7,
+            "start": 44.29,
+            "end": 48.35,
+            "waitMs": 299.99999999999716,
+            "text": "日本の首都はどこですか短く答えてください"
+          },
+          {
+            "turn": 8,
+            "start": 51.874,
+            "end": 55.39,
+            "waitMs": 310.0000000000023,
+            "text": "今日はリビングの照明をつけてください。"
+          },
+          {
+            "turn": 9,
+            "start": 58.786,
+            "end": 62.654,
+            "waitMs": 295.9999999999994,
+            "text": "明日の朝はいつもより早く起こしてください。"
+          }
+        ],
+        "receivedPcmChunks": 35,
+        "scheduledPcmChunks": 35,
+        "activeSourcesAfterEnd": 0
+      }
+    },
+    "memory": {
+      "startedAt": "2026-11-03T17:21:41.304Z",
+      "finishedAt": "2026-11-03T17:24:04.016Z",
+      "durationMs": 142710.58174999998,
+      "requestedIntervalMs": 100,
+      "sampleCount": 1420,
+      "method": "macOS ps -axo pid,ppid,rss,command; rss in KiB, descendants of explicit dedicated service PIDs",
+      "scope": "Hono includes in-process Silero; two speech workers; dedicated Ollama server and all its runner descendants; browser/Vite/OS excluded",
+      "metal": "Total per-model Metal allocations could not be isolated with vmmap/footprint. Ollama /api/ps size_vram peak 230382632 bytes is a reference report and is not confirmed to cover all shared model buffers. Apple Silicon shared Metal mappings overlap RSS; do not add this report to RSS.",
+      "ollamaApiPeak": {
+        "sizeVramBytes": 230382632,
+        "sizeBytes": 230382632,
+        "elapsedMs": 22834.501833,
+        "models": [
+          {
+            "name": "gemma4:e2b-it-q4_K_M",
+            "size": 230382632,
+            "size_vram": 230382632,
+            "context_length": 4096
+          }
+        ]
+      },
+      "roots": {
+        "honoPid": 32288,
+        "ollamaPid": 26599
+      },
+      "processes": [
+        {
+          "pid": 26599,
+          "ppid": 26559,
+          "label": "ollama_server",
+          "peakRssKiB": 35344,
+          "firstSeenMs": 158.01024999999998,
+          "lastSeenMs": 142685.458958
+        },
+        {
+          "pid": 29159,
+          "ppid": 26599,
+          "label": "ollama_runner",
+          "peakRssKiB": 4889152,
+          "firstSeenMs": 158.01024999999998,
+          "lastSeenMs": 142685.458958
+        },
+        {
+          "pid": 32288,
+          "ppid": 32285,
+          "label": "hono_silero",
+          "peakRssKiB": 269216,
+          "firstSeenMs": 158.01024999999998,
+          "lastSeenMs": 142685.458958
+        },
+        {
+          "pid": 32290,
+          "ppid": 32288,
+          "label": "haas_worker",
+          "peakRssKiB": 760640,
+          "firstSeenMs": 158.01024999999998,
+          "lastSeenMs": 142685.458958
+        },
+        {
+          "pid": 32291,
+          "ppid": 32288,
+          "label": "irodori_worker",
+          "peakRssKiB": 2011792,
+          "firstSeenMs": 158.01024999999998,
+          "lastSeenMs": 142685.458958
+        }
+      ],
+      "categoryPeakKiB": {
+        "ollama_server": 35344,
+        "ollama_runner": 4889152,
+        "haas_worker": 760640,
+        "irodori_worker": 2011792,
+        "hono_silero": 269216
+      },
+      "ollamaCombinedPeakKiB": 4924448,
+      "sumOfCategoryPeaksKiB": 7966144,
+      "simultaneousPeak": {
+        "rssKiB": 7938800,
+        "elapsedMs": 97578.777917,
+        "categories": {
+          "ollama_server": 35296,
+          "ollama_runner": 4889152,
+          "haas_worker": 759184,
+          "irodori_worker": 2011232,
+          "hono_silero": 243936
+        }
+      },
+      "disk": {
+        "files": [
+          {
+            "model": "Haas-616M-ja-v1.0-Q8_0.gguf",
+            "logicalBytes": 656381472,
+            "allocatedBytes": 656384000
+          },
+          {
+            "model": "Irodori-TTS-866M-MF-v4.1-F16.gguf",
+            "logicalBytes": 1920321792,
+            "allocatedBytes": 1929523200
+          },
+          {
+            "model": "silero-vad-309K-v6.2-F32.gguf",
+            "logicalBytes": 1238624,
+            "allocatedBytes": 1241088
+          },
+          {
+            "model": "gemma4:e2b-it-q4_K_M (manifest + referenced blobs)",
+            "logicalBytes": 4587159773,
+            "allocatedBytes": 4587184128,
+            "blobCount": 8
+          }
+        ],
+        "logicalBytes": 7165101661,
+        "allocatedBytes": 7174332416
+      },
+      "sileroSeparateRss": null,
+      "reason": "Silero runs in-process in Hono through koffi; Hono RSS includes Silero and PCM buffers. No separate Silero worker exists.",
+      "recommendedMemoryGB": 16,
+      "recommendationBasis": "Observed sampled backend RSS peak 7.57 GiB (component peak sum 7.60 GiB), plus OS/browser/editor and context/output variation. 8 GB provides insufficient headroom. 16 GB is a recommendation, not a tested minimum; measurements used 128 GiB hardware.",
+      "testedOn16GBHardware": false,
+      "actualMedianIntervalMs": 100.42,
+      "actualMaximumIntervalMs": 149.61
+    }
+  },
+  "excerpts": [
+    {
+      "number": 1,
+      "lines": 16,
+      "columns": 40,
+      "sha256": "d5c0e6f8241ace60bf3530f55b9ab72ed3ea4f218babb9869a72e945c37d148f"
+    },
+    {
+      "number": 2,
+      "lines": 10,
+      "columns": 45,
+      "sha256": "b78fed97d23204457fcf67a2855f74897af69d82c7be042d049e32826b1292d6"
+    },
+    {
+      "number": 3,
+      "lines": 16,
+      "columns": 38,
+      "sha256": "d5f38c5041579a2b1dc433795c5619958e0960caf21b92ef65acb05f70d56602"
+    },
+    {
+      "number": 4,
+      "lines": 20,
+      "columns": 44,
+      "sha256": "817d0641f0e918bd8cecd066ff8f902682826a84c608ee542451b1d08b68d0eb"
+    },
+    {
+      "number": 5,
+      "lines": 25,
+      "columns": 43,
+      "sha256": "c0f4b7a6d63d871c29c2db04bb8d3f5d0055fca3fafef07531ec2dbda109c8d5"
+    },
+    {
+      "number": 6,
+      "lines": 10,
+      "columns": 44,
+      "sha256": "6ae0209f8dfc37db546fb37b015f216c03134e2c74f23f207a469eab6bbdc8c0"
+    }
+  ],
+  "unverified": [
+    "physical microphone and speaker",
+    "listening quality and acoustic latency",
+    "GPT-Live real speech interruption while backend work continues",
+    "local active real model computation cancellation",
+    "long-running calls and network failure",
+    "real appliances",
+    "Linux/Windows execution"
+  ],
+  "cleanup": {
+    "testBrowsersClosed": true,
+    "testListenersStopped": [
+      5173,
+      5174,
+      8787,
+      8788,
+      11435
+    ],
+    "existingOllama11434VersionAfterCleanup": "0.40.9"
+  },
+  "localHistoryTools": {
+    "verifiedAt": "2026-11-04",
+    "historyMaxUserTurns": 10,
+    "historyBoundary": "normalized sentences handed to TTS; playback completion not acknowledged",
+    "tests": {
+      "files": 9,
+      "passed": 53,
+      "check": true,
+      "build": true,
+      "excerpts": 7
+    },
+    "toolBenchmark": {
+      "settings": {
+        "stream": true,
+        "temperature": 0.2,
+        "max_tokens": 256,
+        "reasoning_effort": "none"
+      },
+      "summary": {
+        "all": {
+          "passed": 40,
+          "total": 45
+        },
+        "operations": {
+          "passed": 20,
+          "total": 25
+        },
+        "chat": {
+          "passed": 20,
+          "total": 20
+        }
+      },
+      "cases": [
+        {
+          "name": "explicit-on",
+          "passed": 5,
+          "total": 5
+        },
+        {
+          "name": "context-off",
+          "passed": 5,
+          "total": 5
+        },
+        {
+          "name": "implicit-dark",
+          "passed": 5,
+          "total": 5
+        },
+        {
+          "name": "room-only-dark",
+          "passed": 0,
+          "total": 5
+        },
+        {
+          "name": "bedroom-on",
+          "passed": 5,
+          "total": 5
+        },
+        {
+          "name": "chat-greeting",
+          "passed": 5,
+          "total": 5
+        },
+        {
+          "name": "chat-capital",
+          "passed": 5,
+          "total": 5
+        },
+        {
+          "name": "chat-mood",
+          "passed": 5,
+          "total": 5
+        },
+        {
+          "name": "chat-light-topic",
+          "passed": 5,
+          "total": 5
+        }
+      ],
+      "knownFailure": "room-only context then dark: raw tool syntax rejected, no execution or speech",
+      "scope": "real Gemma and tool loop, mock STT/TTS"
+    },
+    "browser": {
+      "scope": "real models with Playwright fake microphone, final concise voice caption",
+      "turns": [
+        {
+          "turn": 1,
+          "metrics": {
+            "vad_final": 316.0,
+            "stt_final": 22.198,
+            "llm_first_token": 202.989,
+            "confirmed_to_first_pcm": 297.955,
+            "tts_first_pcm": 48.327
+          },
+          "input": "リビングの照明をつけて、"
+        },
+        {
+          "turn": 2,
+          "metrics": {
+            "vad_final": 324.0,
+            "stt_final": 22.506,
+            "llm_first_token": 176.585,
+            "confirmed_to_first_pcm": 277.657,
+            "tts_first_pcm": 52.972
+          },
+          "input": "やっぱり消して"
+        }
+      ],
+      "receivedPcm": 6,
+      "scheduledPcm": 6,
+      "lightTransitions": [
+        {
+          "リビング": false
+        },
+        {
+          "リビング": true
+        },
+        {
+          "リビング": true
+        },
+        {
+          "リビング": false
+        }
+      ],
+      "readback": [
+        {
+          "path": "output/playwright/local-history-turn-1.wav",
+          "rate": 48000,
+          "seconds": 2.64,
+          "text": "リビングの照明を付けました",
+          "sha256": "933dece996840400326797497a9dc0bf3016b706a9ef5cdf44505fc70ef38c6d"
+        },
+        {
+          "path": "output/playwright/local-history-turn-2.wav",
+          "rate": 48000,
+          "seconds": 2.52,
+          "text": "リビングの照明を消しました",
+          "sha256": "2bf17e8853001b629264765ad3dc648e530b250fb6b37b224df29279da3c94e8"
+        },
+        {
+          "path": "local-sts/outputs/one-shot-light-final.wav",
+          "rate": 48000,
+          "seconds": 2.64,
+          "text": "リビングの照明を付けました",
+          "sha256": "933dece996840400326797497a9dc0bf3016b706a9ef5cdf44505fc70ef38c6d"
+        }
+      ]
+    },
+    "voice": {
+      "settings": {
+        "voice": "none",
+        "language": "ja",
+        "seed": 1234,
+        "instructions": "落ち着いた成人女性の声。"
+      },
+      "representativeContentMatches": 8,
+      "representativeTotal": 8,
+      "surfaceMatches": 6,
+      "combinedSentenceChallenge": {
+        "text": "はい。東京です。",
+        "recognized": "ハハイ、東京です"
+      },
+      "allWavRate": 48000,
+      "sameOnPcmSha256": "f804b5ab07592b8f4034203ba38a4b0d3c07698aada4729e7013d82cd8f4bb2a"
+    },
+    "unverified": [
+      "original author incident without recording",
+      "physical microphone and speaker listening",
+      "speaker identity across arbitrary sentences",
+      "long conversations and other hardware"
+    ]
+  }
+}

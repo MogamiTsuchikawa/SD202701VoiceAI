@@ -1,0 +1,15 @@
+:root { font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif; color: #111; background: #eee; line-height: 1.7; }
+body { margin: 0; } main { max-width: 760px; margin: 1.5rem auto; padding: 1.5rem; }
+h1 { font-size: 2.2rem; margin: .3rem 0 1rem; } h2 { font-size: 1rem; }
+.eyebrow { color: #555; font-size: 1rem; letter-spacing: .06em; }
+.notice { font-size: 1rem; color: #555; } .controls { display: flex; gap: 1rem; margin: 1.5rem 0; }
+button { font: inherit; padding: .65rem 1.2rem; border: 0; border-radius: .45rem; color: white; background: #222; cursor: pointer; }
+button:disabled { background: #777; cursor: default; } section { padding: .8rem 1.4rem; margin: 1rem 0; background: white; border-radius: .7rem; }
+.light { border-left: 6px solid #aaa; } .light.on { background: #ddd; border-color: #111; }
+strong { font-size: 1.5rem; } audio { width: 100%; } [role=alert] { color: #111; font-weight: bold; }
+
+.partial { color: #555; font-size: .9rem; }
+dl > div { display: flex; justify-content: space-between; gap: 1rem; padding: .4rem 0; }
+dd { margin: 0; white-space: nowrap; font-variant-numeric: tabular-nums; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .9rem; }
+@media (max-width: 480px) { .controls { flex-wrap: wrap; } dl > div { flex-wrap: wrap; gap: 0; } }

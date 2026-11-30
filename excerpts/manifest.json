@@ -1,0 +1,79 @@
+[
+  {
+    "number": 1,
+    "title": "GPT-Live セッション設定と推論への委譲",
+    "file": "list01-live-session.ts",
+    "source": "gpt-live/src/server/session.ts",
+    "start": 33,
+    "end": 51,
+    "lines": 19,
+    "columns": 47,
+    "sha256": "d81086cdc32710202700e0f2a84a8f215cf072abd0cead82677f7a4215037d3e"
+  },
+  {
+    "number": 2,
+    "title": "ブラウザの WebRTC とデータチャネル",
+    "file": "list02-live-media.ts",
+    "source": "gpt-live/src/client/connection.ts",
+    "start": 157,
+    "end": 169,
+    "lines": 13,
+    "columns": 45,
+    "sha256": "e2e0da27552c840b29a68bd7a3e3cbe86521582c7c2c66827e953491cf93f87a"
+  },
+  {
+    "number": 3,
+    "title": "完了したツールの結果返却と推論の再開",
+    "file": "list03-live-tool.ts",
+    "source": "gpt-live/src/server/tools.ts",
+    "start": 90,
+    "end": 108,
+    "lines": 19,
+    "columns": 39,
+    "sha256": "985d19b80bead2456bb2b7b4aaee38ddcb60e47fe7f01742b60700b713586dca"
+  },
+  {
+    "number": 4,
+    "title": "WAV 一発話を STT・LLM・TTS へつなぐ",
+    "file": "list04-one-shot.ts",
+    "source": "local-sts/src/server/one-shot.ts",
+    "start": 15,
+    "end": 37,
+    "lines": 23,
+    "columns": 44,
+    "sha256": "e822a535ddb0f57ec2e148ad46d7a58616fc48b9ae03721689dc2c57aedfebd5"
+  },
+  {
+    "number": 5,
+    "title": "LLM テキストから文単位 TTS と逐次音声へ",
+    "file": "list05-reply.ts",
+    "source": "local-sts/src/server/pipeline.ts",
+    "start": 58,
+    "end": 82,
+    "lines": 25,
+    "columns": 43,
+    "sha256": "c8cf3e45ba6e2d5d4893014f23bd59e6e5cf1a08b506974f32a185033ef4b4cd"
+  },
+  {
+    "number": 6,
+    "title": "発話開始による割り込み",
+    "file": "list06-interruption.ts",
+    "source": "local-sts/src/server/connection.ts",
+    "start": 45,
+    "end": 55,
+    "lines": 11,
+    "columns": 42,
+    "sha256": "990a5dbacc9ed8bd5c250a1b3ee62752e80c9456306e2fbd0a40d20138ef2125"
+  },
+  {
+    "number": 7,
+    "title": "ツール呼び出しと履歴の更新",
+    "file": "list07-conversation.ts",
+    "source": "local-sts/src/server/pipeline.ts",
+    "start": 86,
+    "end": 105,
+    "lines": 20,
+    "columns": 48,
+    "sha256": "1b55c52a6e561436181c492860e9f4feb5b636c471bf135a19e848fd37c8a74c"
+  }
+]
